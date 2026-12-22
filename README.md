@@ -64,6 +64,10 @@ No manual import or configuration needed. Dashboards appear in the "Victron Ener
 - [victron-nodered](https://github.com/lubosstrejcek/victron-nodered) - Node-RED flows
 - [victron-influxdb](https://github.com/lubosstrejcek/victron-influxdb) - InfluxDB configuration
 
+## Support
+
+If this project saves you time, you can support its development with a coffee: [buymeacoffee.com/lubosstrejcek](https://buymeacoffee.com/lubosstrejcek).
+
 ## License
 
 MIT License
